@@ -1,0 +1,10 @@
+*.toml
+*.exe
+*.log
+*.exe~
+*.json
+electron/node_modules
+electron/dist
+covers/
+dist/
+node_modules
